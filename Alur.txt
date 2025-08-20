@@ -1,0 +1,109 @@
+aplikasi resto
+menawarkan pilihan sebagai pelanggan/pekerja
+
+login sebagai pekerja (bisa jika punya akun yang sudah di acc) -> register (bisa namun tidak langsung di acc, menunggu admin mengubah status akun agar bisa digunakan)
+jika login sebagai pekerja yaitu admin, waiter, kasir, owner akan diarahkan ke aplikasi dashboard
+
+privilege admin :
+bisa registrasi namun menunggu acc owner agar tidak sembarang orang jadi admin,
+bisa melihat dashboard, 
+bisa melihat data user (seluruhnya), 
+bisa menambah data user pekerja maupun pelanggan secara manual,
+namun bisa juga mengacc akun pekerja yang pending,
+bisa melihat menu dan entri menu, entri yang lain2 untuk tampilan,
+bisa entri order untuk pelanggan,
+bisa entri transaksi untuk pelanggan,
+bisa generate laporan.
+
+privilege waiter :
+bisa registrasi namun menunggu acc admin agar tidak sembarang orang jadi pekerja,
+bisa melihat dashboard, 
+bisa melihat data user (seluruhnya), 
+namun tidak bisa mengotak atik dan hanya melihat saja ,
+bisa melihat menu namun tidak bisa entri apapun,
+bisa entri order untuk membantu pelanggan,
+bisa generate laporan.
+
+privilege kasir :
+bisa registrasi namun menunggu acc admin agar tidak sembarang orang jadi pekerja,
+bisa melihat dashboard, 
+bisa melihat data user (seluruhnya), 
+namun tidak bisa mengotak atik dan hanya melihat saja,
+bisa melihat menu namun tidak bisa entri apapun,
+bisa entri transaksi setelah pelanggan selesai order,
+bisa generate laporan.
+
+privilege owner :
+bisa login karena sudah memiliki akun tetap terhadap aplikasi,
+bisa melihat dashboard, 
+bisa melihat data user (seluruhnya), 
+bisa mengubah status acc (seluruhnya) namun paling biasa admin biar admin saja yang mengurus yang lain,
+bisa melihat menu namun tidak bisa entri apapun,
+bisa generate laporan.
+
+jika login sebagai pelanggan, maka bisa dilakukan jika sudah memiliki akun dan jika tidak memiliki akun maka registrasi terlebih dahulu dan login lagi
+
+privilege pelangan :
+bisa melihat home(about) tapi tidak dengan dashboard,
+bisa melihat daftar menu,
+bisa melakukan order reservasi table dengan atau tanpa menu, bisa order drive thru.
+
+----------------------------------------------------------------------------------------
+
+buat login registrasi pekerja lalu ke dashboard
+buat login register pelanggan lalu ke home
+
+membuat privillage untuk admin terlebih dahulu, lalu membuat untuk pekerja yang lain
+membuat privillage untuk pelanggan
+
+------------------------------------------------------------------------------
+
+makanan german yang masuk menu
+
+Sauerkraut
+Sauerkraut merupakan kuliner khas Jerman yang terbuat dari irisan halus kol putih yang difermentasi. Rasanya asam, tetapi segar dan lezat.
+2. Gulaschsuppe
+Gulaschsuppe berupa sup kental yang berisi daging sapi. Daging ini tidak dipotong seperti biasanya, tetapi dicincang agak besar.
+3. Kartoffelsalat
+Kartoffelsalat ini semacam salad kentang yang terbuat dari potongan kentang rebus yang dicampur dengan tomat, cuka, mayonaise, bawang bombay segar, dressing milk, telur, dan daging sapi.
+4. Falscher Hase
+Falscher hase ini merupakan makanan khas Jerman yang banyak diminati. Makanan ini terbuat dari daging sapi cincang yang dicampur dengan telur, tepung, dan bawang.
+5. Bratwurst
+Bratwurst merupakan makanan khas Jerman yang paling terkenal. Bratwurst dimakan bersama kartoffelsalat (salad kentang), sauerkraut, dan spicy mustard.
+6. Apfelstrudel
+Apfelstrudel merupakan makanan khas Jerman yang menjadi incaran wisatawan. Kue yang berbentuk bulat dan bertekstur lembut ini berbahan dasar apel. 
+7. Bretzel
+Bentuknya unik seperti pita dan berwarna cokelat eksotis, ditambah taburan garam, bubuk wijen, dan biji bunga matahari. 
+8. Schwarzwalder kirschtorte
+Kue ini dilapisi dengan serutan cokelat dan krim vanila. Cocok untuk kamu yang menyukai makanan manis.
+9. Bienenstich
+Bienenstich merupakan kue manis yang adonannya terbuat dari krim vanila, kacang almond, dan madu sebagai pelapis di atasnya.
+10. Lebkuchen
+Lebkuchen merupakan camilan khas Jerman. Bahan utamanya adalah tepung, madu, telur, kacang walnut, kacang hazelnut, kacang badam, manisan jeruk, potongan buah lemon, marzipan dan rempah-rempah seperti jahe, adas manis, ketumbar, pimento, dan kapulaga.
+11.Rouladen
+Rouladen terdiri dari bacon, bawang bombay, mustard, dan acar. Kemudian dibungkus dengan irisan tipis daging sapi atau daging sapi muda, baru kemudian dimasak.
+12. Kasespatzle
+Kasespatzle merupakan mie telur lembut yang terbuat dari tepung terigu dan telur serta bertabur keju (Käsespätzle) dan bawang panggang.
+13. Sauerbraten
+Sauerbraten merupakan hidangan daging yang yang direndam dalam anggur, cuka, dan rempah-rempah, dan kemudian disimpan hingga sepuluh hari.
+14. Kartofelpuffer
+Kartofelpuffer merupakan panekuk goreng yang terbuat dari kentang parut atau kentang giling yang dicampur dengan tepung, telur, bawang, dan bumbu-bumbu.
+15. Schnitzel
+Schnitzel terbuat dari daging sapi muda atau daging babi (Schwein).
+16. Maultaschen
+Maultaschen adalah pasta khas Jerman yang secara tradisional diisi dengan daging dan bayam lalu  disajikan dalam kaldu panas atau digoreng dengan mentega.
+17. Schweinebraten
+Schweinebraten adalah daging babi panggang tradisional khas Jerman. Hidangan ini biasa disajikan dengan saus ringan, kubis merah, dan pangsit kentang. 
+18. Labskaus
+Labskaus adalah hidangan khas Kota Bremen, Hamburg, dan Lubeck.
+19. Flammkuchen
+Flammkuchen ini dibuat dari roti pipih, creme fraiche, bawang, karamel, dan bacon.
+20. Kalterhund
+Kalterhund adalah kue khas Jerman yang sederhana. Terbuat dari biskuit mentega renyah yang dilapisi cokelat. Kalterhund merupakan pilihan kue ulang tahun terkenal di Jerman.
+
+--------------------------------------------------------------------
+minuman jerman yang masuk menu
+Elderflower syrupelderflower syrup (instagram.com/iba.easy.recepty)Elderflower syrup jadi minuman musim panas terbaik di Jerman. Biasanya, orang Jerman membuat minuman dari elderflower syrup dengan es, soda, dan buah. Sirop ini terbuat dari bunga elderberry, lho. Rasanya cukup manis dengan aroma bunga khas yang mencuat. Orang Jerman menamakan minuman non alkohol ini dengan sebutan holunderblütensirup. 	               2. Filterkaffeefilterkaffee (instagram.com/moccamaster_eu)Kalau ada yang praktis kenapa tidak? Namun, siapa sangka jika orang Jerman suka sekali minum kopi yang mereka buat sendiri di rumah. Mereka memilih biji kopi terlebih dulu, digiling dengan mesin kopi sendiri, dan menyeduhnya.Filterkaffee ini bagian dari gaya hidup masyarakat Jerman, lho. Biarpun ngopi, tapi kopinya menyehatkan karena tidak terkontaminasi dengan pemanis atau pengawet buatan.3. Apfelschorleapfelschorle (instagram.com/gingerseasalt)Sekali teguk, bikin segar di tenggorokan. Apalagi jika apfelschorle disimpan dalam lemari pendingin atau kulkas terlebih dulu sebelum diminum.Apfelschorle adalah minuman non alkohol khas Jerman yang dibuat dari pure buah apel dengan tambahan air soda. Gak harus buah apel, cuka apel pun bisa jadi bahan dasar pembuatan apfelschorle.                                 Baca Juga: 7 Street Food Khas Jerman Bercita Rasa Manis, Sudah Tahu?                           4. Kibakiba (instagram.com/gaihaus)Teksturnya kental, menyegarkan, dan mengenyangkan, kiba jadi minuman tradisional khas Jerman yang wajib dicoba. Minuman ini tak pernah absen saat perayaan Valentine atau Natal tiba. Kiba memiliki dua tampilan berbeda yaitu merah dan putih. Lapisan merah kiba biasanya dibuat dari pisang beku yang dilembutkan bersama buah ceri dan susu almond. Sedangkan lapisan putihnya cukup dari pisang beku atau buah pisang saja dengan susu almond. 5. Eierliköreierlikör (instagram.com/droetkeroesterreich)Minuman bernama eierlikör ini bisa dibilang eegnog-nya Jerman. Bedanya, jika eggnog identik rempah sebagai bahan baku pembuatannya. Eierlikör dibuat dari campuran kuning telur dengan krim kocok, rum, gula halus, dan ekstrak vanili. Minuman ini nikmat banget disajikan dalam suhu ruang, lho. 6. Fassbrausefassbrause (instagram.com/bitburger)Fassbrause merupakan minuman merek di Jerman yang sudah ada sejak tahun 1908, lho. Walau hanya minuman kemasan, fassbrause menjadi minuman kebanggaan masyarakat Jerman apalagi tersedia yang non alkohol.Fassbrause versi non alkohol sendiri bahan utamanya dari buah yang diolah bersama rempah-rempah dan ekstrak malt. 7. Gluehweingluehwein (instagram.com/glamourgermany)Bersaudara dengan apfelschorle, gluehwein bahan utamanya dibuat dari apel. Namun buah apel pada gluehwein dikombinasikan dengan banyak bahan yang di antaranya adalah black tea, cengkih, gula, perasan lemon atau jeruk, dan batang kayu manis. Aroma gluehwein sangat harum.Dinikmati dengan tambahan es, sensasi asam dari perasan jeruk atau lemon mencuat dan menyegarkan. Begitu juga gluehwein versi hangat yang aroma rempah dan rasa manisnya pun kalem.
+
+
+
